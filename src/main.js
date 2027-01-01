@@ -3,10 +3,6 @@ import "@fontsource/inconsolata/700.css";
 import "@fontsource/source-serif-4/400.css";
 import "@fontsource/source-serif-4/400-italic.css";
 import "@fontsource/source-serif-4/700.css";
-import "./styles/tokens.css";
-import "./styles/base.css";
-import "./styles/layout.css";
-import "./styles/preview.css";
 
 import welcome from "./content/welcome.md?raw";
 import { createEditor } from "./editor/editor.js";
