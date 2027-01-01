@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FBF7EF"/>
+  <rect x="96" y="96" width="96" height="8" fill="#A23B1E"/>
+  <text x="96" y="300" font-family="Georgia, serif" font-size="128" font-weight="700" fill="#22223B">Markora</text>
+  <text x="96" y="390" font-family="Georgia, serif" font-size="44" fill="#62606A">Write Markdown. See it as you type.</text>
+  <rect x="96" y="500" width="1008" height="2" fill="#62606A"/>
+</svg>

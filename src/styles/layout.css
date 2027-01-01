@@ -1,0 +1,135 @@
+.app {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  height: 100%;
+  min-height: 32rem;
+}
+
+.bar,
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem var(--edge);
+  border-bottom: 1px solid var(--gray);
+}
+
+.brand {
+  min-width: 0;
+}
+
+.brand h1 {
+  font: 700 1.5rem/1.2 var(--font-serif);
+}
+
+.brand p {
+  color: var(--gray);
+  overflow-wrap: anywhere;
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.view-toggle {
+  display: none;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+}
+
+.pane {
+  min-width: 0;
+  min-height: 0;
+  background: var(--sheet);
+}
+
+#editor {
+  height: 100%;
+}
+
+.pane-preview {
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: var(--edge);
+  border-left: 1px solid var(--gray);
+}
+
+.pane-preview:focus-visible {
+  outline-offset: -3px;
+}
+
+.status {
+  min-height: 4rem;
+  padding: 0.5rem var(--edge);
+  border-top: 1px solid var(--gray);
+  color: var(--gray);
+  overflow-wrap: anywhere;
+}
+
+.status .is-error {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .view-toggle {
+    display: flex;
+  }
+
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 18rem;
+  }
+
+  .app {
+    grid-template-rows: auto auto minmax(18rem, 1fr) auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .workspace {
+    height: 65vh;
+    height: 65svh;
+  }
+
+  .workspace[data-view="write"] .pane-preview,
+  .workspace[data-view="preview"] .pane-write {
+    display: none;
+  }
+
+  .pane-preview {
+    border-left: 0;
+  }
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.status #message {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.credit {
+  white-space: nowrap;
+}
+
+.credit a {
+  color: var(--accent);
+}

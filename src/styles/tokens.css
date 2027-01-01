@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light;
+  --paper: #fbf7ef;
+  --sheet: #fffdf8;
+  --ink: #22223b;
+  --gray: #62606a;
+  --accent: #a23b1e;
+  --edge: clamp(1rem, 3vw, 2rem);
+  --radius: 4px;
+  --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-mono: "Inconsolata", Menlo, Consolas, monospace;
+}

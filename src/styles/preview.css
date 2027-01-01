@@ -1,0 +1,102 @@
+.markdown {
+  font: 400 1.125rem/1.65 var(--font-serif);
+  overflow-wrap: anywhere;
+  hanging-punctuation: first last;
+}
+
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+.markdown a {
+  color: var(--accent);
+}
+
+.markdown img {
+  max-width: 100%;
+  height: auto;
+}
+
+.markdown code {
+  font-family: var(--font-mono);
+  font-variant-numeric: slashed-zero;
+}
+
+.markdown pre {
+  padding: 1rem;
+  border: 1px solid var(--gray);
+  border-radius: var(--radius);
+  background: var(--paper);
+  white-space: pre-wrap;
+}
+
+.markdown blockquote {
+  position: relative;
+  margin: 1em 0;
+}
+
+.markdown blockquote::before {
+  content: "“";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  margin-right: 0.1em;
+  color: var(--accent);
+  font-size: 2em;
+  line-height: 1;
+}
+
+.markdown blockquote blockquote {
+  margin-left: 1.5rem;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 1.5rem;
+}
+
+.markdown li:has(> input[type="checkbox"]) {
+  list-style: none;
+}
+
+.markdown input[type="checkbox"] {
+  margin: 0 0.5rem 0 0;
+  accent-color: var(--accent);
+}
+
+.markdown table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.markdown th,
+.markdown td {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--gray);
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown hr {
+  border: 0;
+  border-top: 1px solid var(--gray);
+}
+
+.hljs-keyword,
+.hljs-title,
+.hljs-built_in,
+.hljs-number,
+.hljs-literal,
+.hljs-name {
+  color: var(--accent);
+}
+
+.hljs-comment {
+  color: var(--gray);
+}
+
+.hljs-string,
+.hljs-attr {
+  font-weight: 700;
+}

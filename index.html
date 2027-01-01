@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Markora: Markdown editor with live preview</title>
+    <meta
+      name="description"
+      content="Write Markdown and see it rendered as you type."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Markora: Markdown editor with live preview"
+    />
+    <meta
+      property="og:description"
+      content="Write Markdown and see it rendered as you type."
+    />
+    <meta property="og:image" content="preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FBF7EF" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta name="author" content="Shalva Khukhashvili" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="bar">
+        <div class="brand">
+          <h1>Markora</h1>
+          <p id="file-name"></p>
+        </div>
+        <div class="group" role="group" aria-label="File">
+          <button type="button" data-action="new">New</button>
+          <button
+            type="button"
+            data-action="open"
+            aria-keyshortcuts="Control+O Meta+O"
+          >
+            Open
+          </button>
+          <button
+            type="button"
+            data-action="save"
+            aria-keyshortcuts="Control+S Meta+S"
+          >
+            Save .md
+          </button>
+          <button
+            type="button"
+            data-action="export"
+            aria-keyshortcuts="Control+Shift+S Meta+Shift+S"
+          >
+            Export HTML
+          </button>
+        </div>
+        <input
+          id="file-input"
+          type="file"
+          accept=".md,.markdown,.mdown,.txt"
+          hidden
+        />
+      </header>
+
+      <div class="tools">
+        <div class="group" role="group" aria-label="Formatting">
+          <button type="button" data-format="bold">Bold</button>
+          <button type="button" data-format="italic">Italic</button>
+          <button type="button" data-format="strike">Strike</button>
+          <button type="button" data-format="heading2">Heading</button>
+          <button type="button" data-format="link">Link</button>
+          <button type="button" data-format="image">Image</button>
+          <button type="button" data-format="bullet">Bullets</button>
+          <button type="button" data-format="numbered">Numbers</button>
+          <button type="button" data-format="task">Tasks</button>
+          <button type="button" data-format="quote">Quote</button>
+          <button type="button" data-format="code">Code</button>
+          <button type="button" data-format="codeblock">Code block</button>
+          <button type="button" data-format="table">Table</button>
+          <button type="button" data-format="rule">Divider</button>
+        </div>
+        <div class="group view-toggle" role="group" aria-label="View">
+          <button type="button" data-view="write" aria-pressed="true">
+            Write
+          </button>
+          <button type="button" data-view="preview" aria-pressed="false">
+            Preview
+          </button>
+        </div>
+      </div>
+
+      <main class="workspace" data-view="write">
+        <section class="pane pane-write" aria-label="Editor">
+          <div id="editor"></div>
+        </section>
+        <section class="pane pane-preview" aria-label="Preview" tabindex="0">
+          <article id="preview" class="markdown"></article>
+        </section>
+      </main>
+
+      <footer class="status">
+        <p id="message" role="status" aria-live="polite"></p>
+        <p class="credit">
+          Created by
+          <a href="https://shako.ge" target="_blank" rel="noopener"
+            >Shalva Khukhashvili</a
+          >
+        </p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
